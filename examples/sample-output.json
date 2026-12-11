@@ -1,0 +1,41 @@
+[
+  {
+    "businessName": "Vault Investments LLC",
+    "filingNumber": "0016094608",
+    "entityType": "Domestic Limited Liability Company",
+    "registrationDate": "2026-12-01",
+    "address": "1 Shielding Way",
+    "city": "Delaware Water Gap",
+    "state": "PA",
+    "zip": "18327",
+    "county": "Monroe",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "businessName": "SMITH INCOLLINGO ADVISORY LLC",
+    "filingNumber": "0016094092",
+    "entityType": "Domestic Limited Liability Company",
+    "registrationDate": "2026-12-01",
+    "address": "31 E Rambler Dr",
+    "city": "Holland",
+    "state": "PA",
+    "zip": "18966-2034",
+    "county": "Bucks",
+    "latitude": 40.18296,
+    "longitude": -74.97519
+  },
+  {
+    "businessName": "HOLSBERG SONS INVESTMENT LLC",
+    "filingNumber": "0016093800",
+    "entityType": "Domestic Limited Liability Company",
+    "registrationDate": "2026-12-01",
+    "address": "3140 Levick St",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "19149-3136",
+    "county": "Philadelphia",
+    "latitude": 40.02909,
+    "longitude": -75.05878
+  }
+]
